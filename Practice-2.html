@@ -1,0 +1,207 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CSS Practice Module 2</title>
+
+  <!-- 1) EXTERNAL CSS -->
+  <link rel="stylesheet" href="CSS/Practice-2.css" />
+
+  <!-- 2) INTERNAL CSS -->
+  <style>
+    /* internal style: 2nd paragraph er jonno */
+    #internal-para {
+      color: teal;
+      text-align: center;
+      font-family: "Segoe UI", sans-serif;
+      font-style: italic;
+    }
+
+    /* universal selector */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* grouping selector */
+    h2, h3 {
+      color: darkslateblue;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    /* background demo sections */
+    .section-1 {
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+
+    .section-2 {
+      background-image: url("images/pic-1.jpg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      padding: 40px;
+      color: white;
+    }
+
+    .section-3 {
+      background-image: url("images/pic-2.jpg");
+      background-repeat: repeat;
+      background-position: top left;
+      padding: 20px;
+    }
+
+    /* display demo */
+    .hidden {
+      display: none;
+    }
+
+    .inline-demo {
+      display: inline;
+    }
+
+    .block-demo {
+      display: block;
+    }
+
+    .inline-block-demo {
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <!-- 3) HEADING, PARAGRAPH, LIST THAKBE -->
+  <header>
+    <h1 id="main-title">My CSS Practice Page</h1>
+    <p class="subtitle">Module 2 – CSS basics recap</p>
+  </header>
+
+  <!-- 1 & 2) THREE PARAGRAPHS WITH INLINE, INTERNAL, EXTERNAL CSS -->
+
+  <!-- INLINE CSS: 1st paragraph -->
+  <p
+    style="
+      color: crimson;
+      text-align: left;
+      font-family: Georgia, serif;
+      font-style: normal;
+    "
+  >
+    This is the first paragraph, styled using inline CSS.
+  </p>
+
+  <!-- INTERNAL CSS: 2nd paragraph (id = internal-para) -->
+  <p id="internal-para">
+    This is the second paragraph, styled using internal CSS.
+  </p>
+
+  <!-- EXTERNAL CSS: 3rd paragraph (class = external-para) -->
+  <p class="external-para">
+    This is the third paragraph, styled using external CSS.
+  </p>
+
+  <hr />
+
+  <!-- 4) TEXT COLOR, ALIGNMENT, FONT FAMILY, FONT STYLE -->
+
+  <section class="section-1">
+    <h2>Text Styling Section</h2>
+    <p class="info-text">
+      This paragraph uses a different color, alignment, font family and font
+      style with external CSS.
+    </p>
+    <ul class="styled-list">
+      <li>First styled list item</li>
+      <li>Second styled list item</li>
+      <li>Third styled list item</li>
+    </ul>
+  </section>
+
+  <hr />
+
+  <!-- 5 & 6) SELECTORS: ID, CLASS, UNIVERSAL + HEADING, P, DIV -->
+
+  <section id="selector-demo">
+    <h3>Selector Demo</h3>
+    <div class="box special-box">
+      This is a div styled with a class.
+    </div>
+    <p class="box">
+      This is a paragraph sharing the same .box class style.
+    </p>
+    <p id="unique-paragraph">
+      This paragraph has a unique ID style (ID selector).
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- 7) MULTIPLE SECTIONS / DIV WITH BACKGROUND COLOR/IMAGE/REPEAT/POSITION/SIZE -->
+
+  <section class="section-2">
+    <h2>Background Image (cover, no-repeat, center)</h2>
+    <p>
+      This section uses a background image with cover, no-repeat and center
+      position.
+    </p>
+  </section>
+
+  <section class="section-3">
+    <h2>Background Pattern (repeat)</h2>
+    <p>
+      This section uses a small image that repeats as a background pattern.
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- 8) BORDER, BORDER-RADIUS, BOX-SHADOW ON DIV, P, IMAGE -->
+
+  <section id="box-demo">
+    <h3>Box Model & Shadows</h3>
+
+    <div class="card">
+      <h4 class="card-title">Card Heading</h4>
+      <p class="card-text">
+        This is a card with padding, border-radius and box-shadow applied.
+      </p>
+      <img
+        class="card-image"
+        src="images/profile-3.png"
+        alt="Sample image"
+      />
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- 9) DISPLAY: NONE, INLINE, BLOCK, INLINE-BLOCK -->
+
+  <section id="display-demo">
+    <h3>Display Property Demo</h3>
+
+    <h4 class="hidden">This heading is hidden (display: none)</h4>
+
+    <p class="inline-demo">
+      This paragraph is inline (inline-demo 1).
+    </p>
+    <p class="inline-demo">
+      This paragraph is inline (inline-demo 2).
+    </p>
+
+    <p class="block-demo">
+      This paragraph is block (takes full width).
+    </p>
+
+    <button class="inline-block-demo btn">
+      Inline-block Button
+    </button>
+    <button class="inline-block-demo btn">
+      Another Inline-block Button
+    </button>
+  </section>
+</body>
+</html>

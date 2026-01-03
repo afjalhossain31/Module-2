@@ -1,0 +1,90 @@
+/* style.css (EXTERNAL CSS) */
+
+/* 3rd paragraph */
+.external-para {
+  color: darkgreen;
+  text-align: right;
+  font-family: "Courier New", monospace;
+  font-style: oblique;
+  margin-bottom: 15px;
+}
+
+/* heading, paragraph, list */
+#main-title {
+  text-align: center;
+  color: #333;
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 20px 0;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-family: Arial, sans-serif;
+  margin-bottom: 20px;
+}
+
+.styled-list {
+  margin-top: 10px;
+  list-style-type: square;
+  color: #444;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 5–6) selectors: class, id, element */
+.box {
+  border: 2px solid steelblue;
+  padding: 10px;
+  margin: 10px 0;
+  font-family: Arial, sans-serif;
+}
+
+.special-box {
+  background-color: #e0f7ff;
+}
+
+#unique-paragraph {
+  color: darkred;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* 8) border, border-radius, box-shadow */
+
+.card {
+  width: 300px;
+  padding: 15px;
+  margin: 20px auto;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background-color: white;
+}
+
+.card-title {
+  margin-bottom: 10px;
+  font-family: "Poppins", sans-serif;
+}
+
+.card-text {
+  margin-bottom: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.card-image {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* buttons for display section */
+
+.btn {
+  padding: 8px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
