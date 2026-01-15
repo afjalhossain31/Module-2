@@ -18,3 +18,23 @@
   Designed card‑style components using `border`, `border-radius` for rounded corners, and `box-shadow` for depth.  
 - **Display property**  
   Worked with `display: block`, `inline`, `inline-block`, and `none` to control layout and visibility.
+
+- **Git**  
+  Learned that Git is a distributed version control system used to track changes in code and collaborate with others.  
+- **GitHub**  
+  Used GitHub as a cloud-based platform to host Git repositories and manage projects online with features like issues and pull requests.  
+- **Core Git commands**  
+  - `git add` to stage changes.  
+  - `git commit` to save a snapshot in the local repository.  
+  - `git push` to send commits to a remote repository.  
+  - `git pull` to fetch and merge changes from a remote.  
+- **Remotes and branches**  
+  Understood that a *remote* is a reference to a repository hosted online (like `origin`) and practiced creating and switching branches (e.g., `git checkout -b new-branch`).  
+- **Merging and pull requests**  
+  Used `git merge` to combine branches into the current branch and learned that a pull request is a request to review and merge changes on platforms like GitHub.
+  
+### Practice Repositories
+
+If anyone wants to check or practice the same topics, there are two public repositories on my GitHub:     
+module-1 – HTML basics practice (structure, text, lists, links, images).     
+module-2 – CSS basics practice (selectors, colors, backgrounds, box model, display, etc.).     
